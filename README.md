@@ -19,3 +19,8 @@
 - > _In order to work in small chunks, they had to imagine the tests that they’d be writing; so that they could write production code that was testable._
 - > _The really effective part of TDD is the size of the cycle, not so much whether you write the test first. The reason we write the tests first is that it encourages us to keep the cycles really short._
 - > _The benefit of writing the tests first is **disciplinary**. Writing the test first keeps your cycles short; and keeps your coverage high, over long periods of time._
+
+## Some problems in real-life
+
+- [Taxi's fare calculation](https://taxi.ml.ac.th/)
+- Enable/disable buttons to save or submit a form.
