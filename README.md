@@ -1,5 +1,11 @@
 # TDD
 
+## Thanks to...
+
+| <img src="assets/robert_c._martin.png" width="200"/> | <img src="assets/kent_beck.jpeg" width="200"/> |
+| ---------------------------------------------------- | ---------------------------------------------- |
+| Robert C. Martin                                     | Kent Beck                                      |
+
 ## [The Cycles of TDD](https://blog.cleancoder.com/uncle-bob/2014/12/17/TheCyclesOfTDD.html)
 
 - **Second-by-Second**: _nano-cycle_: The Three Laws of TDD.
