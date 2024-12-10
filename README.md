@@ -1,5 +1,15 @@
 # TDD
 
+## Problems
+
+<img src="assets/wtf.png"/>
+
+<small>(source: https://commadot.com/wtf-per-minute/)</small>
+
+<img src="assets/testing_pyramid.png"/>
+
+<small>(source: https://codesuite.org/blogs/how-does-testing-pyramid-benefit-the-agile-team/)</small>
+
 ## Thanks to...
 
 | <img src="assets/robert_c._martin.png" width="200"/> | <img src="assets/kent_beck.jpeg" width="200"/> |
